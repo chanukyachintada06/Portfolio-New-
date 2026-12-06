@@ -95,7 +95,7 @@ export const DEFAULT_SITE_SECTIONS: SiteSection[] = [
     title: 'Engineering Philosophy',
     subtitle: 'Systems architecture, reliability, and maintainable product delivery',
     description:
-      'Focused on building end-to-end systems where backend invariants, data modeling, and frontend ergonomics reinforce one another without unnecessary complexity.',
+      'Building secure, intelligent, and scalable digital systems through cybersecurity, AI, and full-stack engineering, with a focus on solving real-world problems through practical innovation, thoughtful architecture, and continuous learning.',
     badge_text: 'Architecture & Background',
     badge_visible: true,
     is_visible: true,
